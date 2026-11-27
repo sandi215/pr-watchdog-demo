@@ -1,1 +1,1 @@
-{"dependencies":{"lodash":"^4.17.20"},"description":"Demo target repo for PR Watchdog (Agentware T5).","name":"pr-watchdog-demo","scripts":{"test":"node --test tests/"},"version":"1.0.0"}
+{"dependencies":{"lodash":"^4.17.20"},"description":"Demo target repo for PR Watchdog (Agentware T5).","name":"pr-watchdog-demo","scripts":{"test":"node --test tests/*.test.js"},"version":"1.0.0"}
